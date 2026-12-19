@@ -76,7 +76,7 @@ PostgreSQL (userdb)
 ## Project Structure
 
 ```
-src/main/java/com/yourname/userservice/
+src/main/java/com/jkoehn90/userservice/
 ├── controller/
 │   └── AuthController.java
 ├── service/
